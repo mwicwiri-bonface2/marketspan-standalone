@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Marketspan | Cross-Border Payments Consultancy for Businesses &amp; Banks</title>
+    <meta
+      name="description"
+      content="Marketspan helps businesses and financial institutions find, compare and integrate the right cross-border payment partners for new markets. Reply within 48 hours."
+    />
+    <meta
+      name="keywords"
+      content="cross-border payments consultancy, payment partner selection, international payments, payment provider comparison, payments API integration, financial institutions, market expansion, Kenya, Africa"
+    />
+    <meta name="author" content="Marketspan" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="theme-color" content="#1450E6" />
+    <link rel="canonical" href="%SITE_URL%/" />
+
+    <!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Marketspan" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:title" content="Marketspan — What's beyond borders?" />
+    <meta
+      property="og:description"
+      content="Your next market might need a different way to move money. We help businesses and financial institutions find the right payment partners."
+    />
+    <meta property="og:image" content="%SITE_URL%/og-image.jpg" />
+    <meta property="og:image:secure_url" content="%SITE_URL%/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Marketspan — What's beyond borders? Cross-border payments consultancy" />
+    <meta property="og:image" content="%SITE_URL%/og-image-square.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="1200" />
+
+    <!-- X (Twitter) -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Marketspan — What's beyond borders?" />
+    <meta
+      name="twitter:description"
+      content="Your next market might need a different way to move money. We help you find it."
+    />
+    <meta name="twitter:image" content="%SITE_URL%/og-image.jpg" />
+    <meta name="twitter:image:alt" content="Marketspan — What's beyond borders? Cross-border payments consultancy" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    />
+
+    <!-- Runs before first paint to avoid a light/dark flash. Keep the storage key in sync with src/lib/theme.ts. -->
+    <script>
+      (function () {
+        var t = null;
+        try {
+          t = localStorage.getItem("ms_theme");
+        } catch (e) {}
+        var d =
+          t === "dark" || (t !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.toggle("dark", d);
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "%SITE_URL%/#organization",
+            "name": "Marketspan",
+            "slogan": "What's beyond borders?",
+            "description": "Cross-border payments consultancy helping businesses and financial institutions find, assess and integrate payment partners.",
+            "url": "%SITE_URL%/",
+            "logo": "%SITE_URL%/icon-512.png",
+            "image": "%SITE_URL%/og-image.jpg",
+            "telephone": "+971586883019",
+            "areaServed": "Worldwide",
+            "knowsAbout": ["Cross-border payments", "Payment partner selection", "Payments API integration"],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+971586883019",
+              "contactType": "customer service",
+              "availableLanguage": "English"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "%SITE_URL%/#website",
+            "url": "%SITE_URL%/",
+            "name": "Marketspan",
+            "inLanguage": "en",
+            "publisher": { "@id": "%SITE_URL%/#organization" }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This website needs JavaScript to be enabled.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

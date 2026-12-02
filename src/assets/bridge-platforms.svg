@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" width="1536" height="1024" role="img" aria-label="Blue bridge connecting two platforms">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f8fe"/>
+      <stop offset="0.55" stop-color="#dcebfb"/>
+      <stop offset="1" stop-color="#c9def7"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef3fa"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d6e1ef"/>
+      <stop offset="0.5" stop-color="#e9eff7"/>
+      <stop offset="1" stop-color="#c7d5e8"/>
+    </linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b8cf5"/>
+      <stop offset="1" stop-color="#3466e8"/>
+    </linearGradient>
+    <linearGradient id="deckSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2450d6"/>
+      <stop offset="1" stop-color="#1c3fb0"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop offset="0" stop-color="#7b9fd6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7b9fd6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1536" height="1024" fill="url(#sky)"/>
+  <!-- soft ground shadows -->
+  <ellipse cx="370" cy="720" rx="360" ry="115" fill="url(#shadow)"/>
+  <ellipse cx="1190" cy="720" rx="360" ry="115" fill="url(#shadow)"/>
+  <ellipse cx="785" cy="680" rx="190" ry="26" fill="url(#shadow)"/>
+  <!-- left platform (top surface centred at y=560) -->
+  <path d="M80 560 v66 a290 92 0 0 0 580 0 v-66 z" fill="url(#side)"/>
+  <ellipse cx="370" cy="560" rx="290" ry="92" fill="url(#top)"/>
+  <!-- right platform (identical size and height) -->
+  <path d="M900 560 v66 a290 92 0 0 0 580 0 v-66 z" fill="url(#side)"/>
+  <ellipse cx="1190" cy="560" rx="290" ry="92" fill="url(#top)"/>
+  <!-- level bridge: one straight plank, both ends at exactly y=546 -->
+  <rect x="600" y="560" width="360" height="9" fill="url(#deckSide)"/>
+  <rect x="600" y="546" width="360" height="14" rx="2" fill="url(#deck)"/>
+  <rect x="600" y="546" width="360" height="2" fill="#a9c4fb" opacity="0.8"/>
+</svg>
